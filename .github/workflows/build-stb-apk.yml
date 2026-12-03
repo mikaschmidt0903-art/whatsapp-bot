@@ -3,7 +3,6 @@ on:
   push:
     paths:
       - ".buildzip/**"
-      - ".github/workflows/build-stb-apk.yml"
   workflow_dispatch:
 permissions:
   contents: read
